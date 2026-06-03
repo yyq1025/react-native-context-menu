@@ -2,7 +2,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "paths": {
-      "@simonegauli/react-native-context-menu": ["./src/index"]
+      "@yyq1025/react-native-context-menu": ["./src/index"]
     },
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,

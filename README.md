@@ -1,7 +1,7 @@
-# @simonegauli/react-native-context-menu
+# @yyq1025/react-native-context-menu
 
-[![npm version](https://img.shields.io/npm/v/@simonegauli/react-native-context-menu)](https://www.npmjs.com/package/@simonegauli/react-native-context-menu)
-[![Platform](<https://img.shields.io/badge/platform-iOS%20%7C%20Android%20(stub)%20%7C%20Web%20(stub)-lightgrey>)](https://github.com/Pnlvfx/react-native-context-menu)
+[![npm version](https://img.shields.io/npm/v/@yyq1025/react-native-context-menu)](https://www.npmjs.com/package/@yyq1025/react-native-context-menu)
+[![Platform](<https://img.shields.io/badge/platform-iOS%20%7C%20Android%20(stub)%20%7C%20Web%20(stub)-lightgrey>)](https://github.com/yyq1025/react-native-context-menu)
 [![React Native](https://img.shields.io/badge/react--native-0.76%2B-blue)](https://reactnative.dev/docs/new-architecture-intro)
 [![React](https://img.shields.io/badge/react-19%2B-blue)](https://react.dev)
 [![License](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
@@ -10,9 +10,14 @@ Native iOS context menus (long-press / 3D Touch) for React Native — built on t
 
 ---
 
-## ⚠️ Maintainer notice
+## Fork notice
 
-I’m building this package in my free time (evenings and weekends), so development moves at a ~weekly cadence. If you need a feature, found a bug, or have any request — **please open an issue on [GitHub](https://github.com/Pnlvfx/react-native-context-menu/issues)**. That helps me prioritise what matters most to the community.
+This is a fork of [**Pnlvfx/react-native-context-menu**](https://github.com/Pnlvfx/react-native-context-menu) that fixes a New Architecture crash and improves the lift preview:
+
+- **Fabric unmount crash** — the context-menu lift reparented the Fabric-tracked view inside virtualized lists (`FlatList` / `SectionList` / LegendList), so scrolling after opening a menu threw `NSInternalInconsistencyException` (_"Attempt to unmount a view which has a different index"_). The `UIContextMenuInteraction` now lives on an inner container view, so the lift never moves the view the list indexes.
+- **App-colored preview** — the lift shows the row's own (theme-aware) background instead of UIKit's default gray platter.
+
+For these changes, open issues / PRs on [yyq1025/react-native-context-menu](https://github.com/yyq1025/react-native-context-menu/issues).
 
 ---
 
@@ -36,7 +41,7 @@ The old architecture (Paper) is **not** supported. Make sure `newArchEnabled=tru
 ## Installation
 
 ```bash
-yarn add @simonegauli/react-native-context-menu
+yarn add @yyq1025/react-native-context-menu
 ```
 
 Then install the CocoaPods:
@@ -64,7 +69,7 @@ import {
   GestureHandlerRootView,
   Pressable,
 } from 'react-native-gesture-handler';
-import * as ContextMenu from '@simonegauli/react-native-context-menu';
+import * as ContextMenu from '@yyq1025/react-native-context-menu';
 
 export default function App() {
   return (

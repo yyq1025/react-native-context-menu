@@ -1,6 +1,6 @@
 {
-  "name": "@simonegauli/react-native-context-menu",
-  "version": "0.3.0",
+  "name": "@yyq1025/react-native-context-menu",
+  "version": "0.3.1",
   "description": "Native context menus for React Native — built on Fabric with a composable slot-based API",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
@@ -65,14 +65,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Pnlvfx/react-native-context-menu.git"
+    "url": "git+https://github.com/yyq1025/react-native-context-menu.git"
   },
-  "author": "Simone Gauli <simonegauli@gmail.com>",
+  "author": "Yueqian Yang <yangyueqian1025@gmail.com>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Pnlvfx/react-native-context-menu/issues"
+    "url": "https://github.com/yyq1025/react-native-context-menu/issues"
   },
-  "homepage": "https://github.com/Pnlvfx/react-native-context-menu#readme",
+  "homepage": "https://github.com/yyq1025/react-native-context-menu#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
     "access": "public"
